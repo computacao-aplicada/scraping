@@ -1,0 +1,6 @@
+# robots.txt do mini-site didático
+# Uso permitido para fins acadêmicos e de teste.
+User-agent: *
+Allow: /
+Disallow: /privado/
+Crawl-delay: 2
